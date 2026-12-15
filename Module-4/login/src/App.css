@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.login-card {
+  width: 400px;
+  margin: 50px auto;
+  padding: 25px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.login-card h2 {
+  text-align: center;
+}
+
+.login-card input {
+  padding: 8px;
+  margin-left: 10px;
+}
+
+.login-card button {
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+.login-card p {
+  font-weight: bold;
+}
